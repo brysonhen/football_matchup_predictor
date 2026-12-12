@@ -43,61 +43,61 @@
   "test_seasons": [
     "2627"
   ],
-  "last_match_date": "2026-12-03",
+  "last_match_date": "2026-12-06",
   "metrics": {
-    "dummy_log_loss": 1.0926,
-    "form_log_loss": 1.0773,
-    "model_log_loss": 1.0729,
-    "model_accuracy": 0.4054
+    "dummy_log_loss": 1.1013,
+    "form_log_loss": 1.0959,
+    "model_log_loss": 1.0945,
+    "model_accuracy": 0.3802
   },
   "confusion_matrix": [
     [
-      32,
+      33,
       0,
-      14
+      16
+    ],
+    [
+      25,
+      0,
+      12
     ],
     [
       22,
-      0,
-      10
-    ],
-    [
-      20,
       0,
       13
     ]
   ],
   "classification_report": {
     "H": {
-      "precision": 0.43243243243243246,
-      "recall": 0.6956521739130435,
-      "f1-score": 0.5333333333333333,
-      "support": 46.0
+      "precision": 0.4125,
+      "recall": 0.673469387755102,
+      "f1-score": 0.5116279069767442,
+      "support": 49.0
     },
     "D": {
       "precision": 0.0,
       "recall": 0.0,
       "f1-score": 0.0,
-      "support": 32.0
+      "support": 37.0
     },
     "A": {
-      "precision": 0.35135135135135137,
-      "recall": 0.3939393939393939,
-      "f1-score": 0.37142857142857144,
-      "support": 33.0
+      "precision": 0.3170731707317073,
+      "recall": 0.37142857142857144,
+      "f1-score": 0.34210526315789475,
+      "support": 35.0
     },
-    "accuracy": 0.40540540540540543,
+    "accuracy": 0.38016528925619836,
     "macro avg": {
-      "precision": 0.26126126126126126,
-      "recall": 0.36319718928414585,
-      "f1-score": 0.30158730158730157,
-      "support": 111.0
+      "precision": 0.24319105691056908,
+      "recall": 0.3482993197278912,
+      "f1-score": 0.28457772337821297,
+      "support": 121.0
     },
     "weighted avg": {
-      "precision": 0.2836620404187972,
-      "recall": 0.40540540540540543,
-      "f1-score": 0.3314457314457315,
-      "support": 111.0
+      "precision": 0.25876083450917153,
+      "recall": 0.38016528925619836,
+      "f1-score": 0.3061442285321222,
+      "support": 121.0
     }
   }
 }
