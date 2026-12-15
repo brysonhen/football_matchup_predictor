@@ -43,61 +43,61 @@
   "test_seasons": [
     "2627"
   ],
-  "last_match_date": "2026-12-06",
+  "last_match_date": "2026-12-14",
   "metrics": {
-    "dummy_log_loss": 1.1013,
-    "form_log_loss": 1.0959,
-    "model_log_loss": 1.0945,
-    "model_accuracy": 0.3802
+    "dummy_log_loss": 1.1012,
+    "form_log_loss": 1.0945,
+    "model_log_loss": 1.087,
+    "model_accuracy": 0.3969
   },
   "confusion_matrix": [
     [
-      33,
+      36,
       0,
-      16
+      17
     ],
     [
-      25,
+      28,
       0,
       12
     ],
     [
       22,
       0,
-      13
+      16
     ]
   ],
   "classification_report": {
     "H": {
-      "precision": 0.4125,
-      "recall": 0.673469387755102,
-      "f1-score": 0.5116279069767442,
-      "support": 49.0
+      "precision": 0.4186046511627907,
+      "recall": 0.6792452830188679,
+      "f1-score": 0.5179856115107914,
+      "support": 53.0
     },
     "D": {
       "precision": 0.0,
       "recall": 0.0,
       "f1-score": 0.0,
-      "support": 37.0
+      "support": 40.0
     },
     "A": {
-      "precision": 0.3170731707317073,
-      "recall": 0.37142857142857144,
-      "f1-score": 0.34210526315789475,
-      "support": 35.0
+      "precision": 0.35555555555555557,
+      "recall": 0.42105263157894735,
+      "f1-score": 0.3855421686746988,
+      "support": 38.0
     },
-    "accuracy": 0.38016528925619836,
+    "accuracy": 0.3969465648854962,
     "macro avg": {
-      "precision": 0.24319105691056908,
-      "recall": 0.3482993197278912,
-      "f1-score": 0.28457772337821297,
-      "support": 121.0
+      "precision": 0.2580534022394488,
+      "recall": 0.36676597153260504,
+      "f1-score": 0.30117592672849675,
+      "support": 131.0
     },
     "weighted avg": {
-      "precision": 0.25876083450917153,
-      "recall": 0.38016528925619836,
-      "f1-score": 0.3061442285321222,
-      "support": 121.0
+      "precision": 0.27249738643312227,
+      "recall": 0.3969465648854962,
+      "f1-score": 0.32140335740237025,
+      "support": 131.0
     }
   }
 }
