@@ -43,61 +43,61 @@
   "test_seasons": [
     "2627"
   ],
-  "last_match_date": "2026-12-13",
+  "last_match_date": "2026-12-20",
   "metrics": {
-    "dummy_log_loss": 1.0541,
-    "form_log_loss": 1.1282,
-    "model_log_loss": 1.0241,
-    "model_accuracy": 0.514
+    "dummy_log_loss": 1.0497,
+    "form_log_loss": 1.1065,
+    "model_log_loss": 1.0151,
+    "model_accuracy": 0.5259
   },
   "confusion_matrix": [
     [
-      36,
+      41,
       4,
-      11
+      12
     ],
     [
-      12,
+      13,
       1,
-      11
+      12
     ],
     [
       14,
       0,
-      18
+      19
     ]
   ],
   "classification_report": {
     "H": {
-      "precision": 0.5806451612903226,
-      "recall": 0.7058823529411765,
-      "f1-score": 0.6371681415929203,
-      "support": 51.0
+      "precision": 0.6029411764705882,
+      "recall": 0.7192982456140351,
+      "f1-score": 0.656,
+      "support": 57.0
     },
     "D": {
       "precision": 0.2,
-      "recall": 0.041666666666666664,
-      "f1-score": 0.06896551724137931,
-      "support": 24.0
+      "recall": 0.038461538461538464,
+      "f1-score": 0.06451612903225806,
+      "support": 26.0
     },
     "A": {
-      "precision": 0.45,
-      "recall": 0.5625,
+      "precision": 0.4418604651162791,
+      "recall": 0.5757575757575758,
       "f1-score": 0.5,
-      "support": 32.0
+      "support": 33.0
     },
-    "accuracy": 0.514018691588785,
+    "accuracy": 0.5258620689655172,
     "macro avg": {
-      "precision": 0.41021505376344086,
-      "recall": 0.4366830065359477,
-      "f1-score": 0.40204455294476654,
-      "support": 107.0
+      "precision": 0.4149338805289558,
+      "recall": 0.4445057866110498,
+      "f1-score": 0.40683870967741936,
+      "support": 116.0
     },
     "weighted avg": {
-      "precision": 0.45619535725052757,
-      "recall": 0.514018691588785,
-      "f1-score": 0.4686985760283368,
-      "support": 107.0
+      "precision": 0.4668020897212133,
+      "recall": 0.5258620689655172,
+      "f1-score": 0.4790467185761958,
+      "support": 116.0
     }
   }
 }
